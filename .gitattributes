@@ -1,0 +1,36 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# PHP source files
+*.php text eol=lf
+
+# Web files
+*.html text eol=lf
+*.css  text eol=lf
+*.js   text eol=lf
+*.json text eol=lf
+*.md   text eol=lf
+*.yaml text eol=lf
+*.yml  text eol=lf
+*.xml  text eol=lf
+
+# Config files
+*.ini  text eol=lf
+*.conf text eol=lf
+*.dist text eol=lf
+*.env  text eol=lf
+
+# Shell scripts
+*.sh text eol=lf
+
+# Binary files - do not modify
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary
+*.ico  binary
+*.svg  binary
+*.pdf  binary
+*.zip  binary
+*.tar  binary
+*.gz   binary
