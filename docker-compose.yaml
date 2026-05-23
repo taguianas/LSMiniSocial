@@ -13,6 +13,7 @@ services:
     working_dir: /var/www/
     environment:
       - PHP_IDE_CONFIG=serverName=0.0.0.0:${XDEBUG_PORT}
+      - COMPOSER_MAX_PARALLEL_HTTP=1
     extra_hosts:
       - "host.docker.internal:host-gateway"
     volumes:
