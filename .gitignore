@@ -1,0 +1,44 @@
+# -------------------------
+# Dependencies
+# -------------------------
+vendor/
+
+# -------------------------
+# CodeIgniter - writable dirs (runtime files)
+# -------------------------
+writable/debugbar/*.json
+writable/logs/*.log
+writable/session/*
+
+# -------------------------
+# Uploaded files (keep only .gitkeep placeholders)
+# -------------------------
+public/uploads/avatars/*
+!public/uploads/avatars/.gitkeep
+public/uploads/posts/*
+!public/uploads/posts/.gitkeep
+
+# -------------------------
+# Build / output artifacts
+# -------------------------
+_workbook_build/
+outputs/
+
+# -------------------------
+# Operating system files
+# -------------------------
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# -------------------------
+# Editor / IDE
+# -------------------------
+*.swp
+*~
+.idea/
+.vscode/
+*.iml
