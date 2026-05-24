@@ -13,7 +13,7 @@
 ## Instructions
 
 1. After cloning the project, open your terminal and access the root folder using the `cd /path/to/the/folder` command.
-2. Edit the `.env` file with the desired information for your project. Do not forget to edit the line `12` with the name of the architecture that you are using. The available platform architectures are: `linux/amd64`, `linux/arm/v7`, `linux/arm64`.
+2. Edit the `.env` file with the desired information for your project.
 3. Once it has been created, execute the command `docker compose up -d` in your terminal to run your local environment.
 
 **Note:** The first time you run this command it will take some time because it will download all the required images from the Hub.
@@ -78,6 +78,5 @@ Those PHP extensions are included in the environment:
    - intl
    - mysqli
    - xdebug
-   - wkhtmltopdf
 
 If you need to include more extensions you can add them in the `Dockerfile` that you must find in the root of the environment folder.

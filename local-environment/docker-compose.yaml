@@ -4,7 +4,6 @@ services:
       args:
         user: ${DOCKER_USER}
         uid: ${UID}
-        targetPlatform: ${ARCH}
       context: ./
       dockerfile: Dockerfile
     image: ${PROJECT_NAME}
