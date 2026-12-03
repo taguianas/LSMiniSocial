@@ -57,10 +57,12 @@ The Docker and CodeIgniter database values must match:
 database.default.hostname = mysql
 database.default.database = project_db
 database.default.username = pw2user
-database.default.password = pw2pass
+database.default.password =
 database.default.DBDriver = MySQLi
 database.default.port = 3306
 ```
+
+Set `DB_PASSWORD`, `DB_ROOT_PASSWORD` and `database.default.password` locally before starting Docker. Use matching database credentials and never commit them. Rotate any credentials previously published here.
 
 For local Laragon or direct MySQL, use your own host, database, username, and password.
 
